@@ -93,13 +93,6 @@ const SCALE = {
 
 const TOKENS = { ...SCALE, ...SURFACE };
 
-/** Surfaces whose dark value must survive even if the theme service is late. */
-export const EXPECTED = {
-  bgBase: SURFACE['--dsw-alias-bg-base'].dark,
-  sidebar: SURFACE['--dsw-specific-sidebar-fill'].dark,
-  label: SURFACE['--dsw-alias-label-primary'].dark,
-};
-
 window.__ModuleLoader__.load({
   id: SOURCE,
   factory() {
