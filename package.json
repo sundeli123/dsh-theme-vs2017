@@ -1,0 +1,40 @@
+{
+  "name": "dsh-theme-vs2017",
+  "version": "1.0.2",
+  "description": "Visual Studio 2017 Dark (C/C++) grey palette for the DeepSeek Harness dark theme: one uniform #252526 sheet across sidebar, conversation and panels.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "theme",
+    "dark",
+    "visual-studio",
+    "vs2017",
+    "codebuddy"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
